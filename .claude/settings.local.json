@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"try { const fs=require\\('fs'\\); new Function\\(fs.readFileSync\\('d:/Personal/Samriddhi_Portfolio/js/main.js','utf8'\\)\\); console.log\\('JS syntax OK'\\); } catch\\(e\\){ console.error\\('JS syntax error:', e.message\\); process.exit\\(1\\); }\")",
+      "Bash(python -m http.server 5500)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} · %{size_download} bytes\\\\n\" http://localhost:5500/index.html)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} · %{size_download} bytes\\\\n\" http://localhost:5500/css/style.css)",
+      "Bash(curl -s -o /dev/null -w \"HTTP %{http_code} · %{size_download} bytes\\\\n\" http://localhost:5500/js/main.js)",
+      "Bash(start http://localhost:5500/)",
+      "Bash(node -e \"try { const fs=require\\('fs'\\); new Function\\(fs.readFileSync\\('d:/Personal/Samriddhi_Portfolio/js/main.js','utf8'\\)\\); console.log\\('JS syntax OK'\\); } catch\\(e\\){ console.error\\('JS error:', e.message\\); process.exit\\(1\\); }\")",
+      "Bash(curl -s -o /dev/null -w \"HTML %{http_code} %{size_download}b\\\\n\" http://localhost:5500/index.html)",
+      "Bash(curl -s -o /dev/null -w \"CSS  %{http_code} %{size_download}b\\\\n\" http://localhost:5500/css/style.css)",
+      "Bash(curl -s -o /dev/null -w \"JS   %{http_code} %{size_download}b\\\\n\" http://localhost:5500/js/main.js)"
+    ]
+  }
+}

@@ -1,0 +1,600 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Samriddhi — Social Media Strategist crafting brand voices, viral campaigns, and communities that convert." />
+  <title>Samriddhi — Social Media Strategist</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ====== SCROLL PROGRESS BAR ====== -->
+  <div class="progress" data-progress><span></span></div>
+
+  <!-- ====== CUSTOM CURSOR ====== -->
+  <div class="cursor" data-cursor>
+    <div class="cursor__dot"></div>
+    <div class="cursor__ring"></div>
+  </div>
+
+  <!-- ====== PRELOADER ====== -->
+  <div class="loader" data-loader>
+    <div class="loader__inner">
+      <div class="loader__count">
+        <span data-loader-count>0</span><span class="loader__pct">%</span>
+      </div>
+      <div class="loader__bar"><span data-loader-bar></span></div>
+      <div class="loader__label">Loading the feed —</div>
+    </div>
+  </div>
+
+  <!-- ====== NAVBAR ====== -->
+  <header class="nav" data-nav>
+    <a class="nav__brand" href="#top" data-magnetic>
+      <span class="nav__brand-dot"></span>
+      Samriddhi<span class="nav__brand-mark">®</span>
+    </a>
+    <nav class="nav__links">
+      <a href="#about" data-link>About</a>
+      <a href="#services" data-link>Services</a>
+      <a href="#process" data-link>Process</a>
+      <a href="#work" data-link>Work</a>
+      <a href="#contact" data-link>Contact</a>
+    </nav>
+    <a href="#contact" class="nav__cta" data-magnetic>
+      <span>Let's talk</span>
+      <svg width="14" height="14" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </header>
+
+  <main id="top">
+
+    <!-- ====== HERO ====== -->
+    <section class="hero">
+      <div class="hero__meta">
+        <span class="dot"></span>
+        <span data-marquee-line>Available for projects — Q3 2026 · Mumbai / Remote ·</span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="word" data-word>Social</span></span>
+        <span class="line"><span class="word" data-word>Media</span> <span class="word italic" data-word>Strategist</span></span>
+        <span class="line"><span class="word" data-word>&amp;</span> <span class="word" data-word>Brand</span> <span class="word italic" data-word>Storyteller.</span></span>
+      </h1>
+
+      <div class="hero__foot">
+        <p class="hero__bio" data-fade>
+          I help founder-led brands turn scroll-stoppers into systems —
+          building voice, content engines, and communities that compound.
+        </p>
+        <div class="hero__scroll" data-fade>
+          <div class="hero__scroll-line"><span></span></div>
+          <span class="hero__scroll-label">Scroll</span>
+        </div>
+      </div>
+
+      <div class="hero__corners">
+        <span class="corner top-left">SMR <em>/</em> 26</span>
+        <span class="corner top-right">v04 — portfolio</span>
+        <span class="corner bottom-left">Est. 2021</span>
+        <span class="corner bottom-right">↳ scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- ====== MARQUEE STRIP ====== -->
+    <section class="strip" aria-hidden="true">
+      <div class="strip__track" data-strip>
+        <span>Content Strategy</span><span class="strip__sep">✺</span>
+        <span>Community Growth</span><span class="strip__sep">✺</span>
+        <span>Paid Social</span><span class="strip__sep">✺</span>
+        <span>Brand Voice</span><span class="strip__sep">✺</span>
+        <span>Influencer Ops</span><span class="strip__sep">✺</span>
+        <span>Analytics &amp; Reporting</span><span class="strip__sep">✺</span>
+        <!-- duplicate for seamless loop -->
+        <span>Content Strategy</span><span class="strip__sep">✺</span>
+        <span>Community Growth</span><span class="strip__sep">✺</span>
+        <span>Paid Social</span><span class="strip__sep">✺</span>
+        <span>Brand Voice</span><span class="strip__sep">✺</span>
+        <span>Influencer Ops</span><span class="strip__sep">✺</span>
+        <span>Analytics &amp; Reporting</span><span class="strip__sep">✺</span>
+      </div>
+    </section>
+
+    <!-- ====== ABOUT ME (PERSONAL) ====== -->
+    <section class="about" id="about">
+      <div class="section__head">
+        <span class="section__index">01 / About me</span>
+        <span class="section__star">✦</span>
+      </div>
+
+      <div class="about__layout">
+
+        <!-- Sticky avatar column -->
+        <aside class="about__visual">
+          <div class="avatar" data-avatar>
+            <div class="avatar__ring" data-avatar-ring aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <defs>
+                  <path id="ringPath" d="M100,100 m-94,0 a94,94 0 1,1 188,0 a94,94 0 1,1 -188,0"/>
+                </defs>
+                <text class="ring-text">
+                  <textPath href="#ringPath">
+                    SAMRIDDHI · SOCIAL MEDIA STRATEGIST · AVAILABLE Q3 2026 ·
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+
+            <div class="avatar__frame" data-avatar-frame>
+              <svg class="avatar__svg" viewBox="0 0 320 320" preserveAspectRatio="xMidYMid meet" aria-label="Illustrated portrait of Samriddhi">
+                <defs>
+                  <radialGradient id="avBg" cx="35%" cy="28%" r="80%">
+                    <stop offset="0%"  stop-color="#ffd1b3"/>
+                    <stop offset="40%" stop-color="#ff7a4d"/>
+                    <stop offset="100%" stop-color="#3a160a"/>
+                  </radialGradient>
+                  <clipPath id="avClip">
+                    <circle cx="160" cy="160" r="150"/>
+                  </clipPath>
+                </defs>
+
+                <!-- Background disc -->
+                <circle cx="160" cy="160" r="150" fill="url(#avBg)"/>
+
+                <g clip-path="url(#avClip)">
+                  <!-- Back hair -->
+                  <path class="av-hair-back" d="M55,170 Q55,38 160,38 Q265,38 265,170 L265,230 Q265,272 222,272 L98,272 Q55,272 55,230 Z" fill="#1a0e08"/>
+
+                  <!-- Neck -->
+                  <path d="M138,232 L138,266 L182,266 L182,232 Z" fill="#efd9c0"/>
+
+                  <!-- Face -->
+                  <ellipse class="av-face" cx="160" cy="170" rx="58" ry="72" fill="#f7e2c8"/>
+
+                  <!-- Front bangs -->
+                  <path class="av-hair-front" d="M100,138 Q140,96 200,118 Q230,134 220,156 Q200,150 175,155 Q150,160 125,156 Q108,154 100,138 Z" fill="#1a0e08"/>
+
+                  <!-- Eyebrows -->
+                  <path class="av-brow" d="M128,160 Q140,156 152,160" stroke="#1a0e08" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+                  <path class="av-brow" d="M168,160 Q180,156 192,160" stroke="#1a0e08" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+
+                  <!-- Eyes (with blink animation hook) -->
+                  <g class="av-eyes" data-eyes>
+                    <ellipse class="av-eye" cx="140" cy="176" rx="3.4" ry="5"  fill="#1a0e08"/>
+                    <ellipse class="av-eye" cx="180" cy="176" rx="3.4" ry="5"  fill="#1a0e08"/>
+                  </g>
+
+                  <!-- Blush -->
+                  <ellipse cx="128" cy="200" rx="9" ry="5" fill="#ff5a36" opacity="0.28"/>
+                  <ellipse cx="192" cy="200" rx="9" ry="5" fill="#ff5a36" opacity="0.28"/>
+
+                  <!-- Nose -->
+                  <path d="M160,184 Q156,196 162,202" stroke="#c98e6d" stroke-width="1.6" fill="none" stroke-linecap="round" opacity="0.7"/>
+
+                  <!-- Smile -->
+                  <path class="av-smile" d="M145,212 Q160,224 175,212" stroke="#1a0e08" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+
+                  <!-- Earrings -->
+                  <circle cx="103" cy="190" r="4" fill="#e8c547"/>
+                  <circle cx="217" cy="190" r="4" fill="#e8c547"/>
+
+                  <!-- Shoulders / collar -->
+                  <path d="M40,310 Q40,255 160,255 Q280,255 280,310 L280,320 L40,320 Z" fill="#1a1408"/>
+                  <path d="M120,258 Q160,272 200,258" stroke="#f4ede1" stroke-width="1" fill="none" opacity="0.5"/>
+                </g>
+
+                <!-- Outer frame stroke -->
+                <circle cx="160" cy="160" r="150" fill="none" stroke="rgba(244,237,225,0.22)" stroke-width="1"/>
+                <circle cx="160" cy="160" r="150" fill="none" stroke="rgba(255,90,54,0.5)" stroke-width="1" stroke-dasharray="2 6"/>
+              </svg>
+
+              <div class="avatar__grain" aria-hidden="true"></div>
+            </div>
+
+            <!-- Floating chips -->
+            <span class="chip chip--1" data-chip>
+              <span class="chip__dot"></span> Mumbai, IN
+            </span>
+            <span class="chip chip--2" data-chip>
+              ✿ Open · Q3 2026
+            </span>
+            <span class="chip chip--3" data-chip>
+              ☕ coffee no. 3
+            </span>
+            <span class="chip chip--4" data-chip>
+              <strong>♪ Now playing</strong><br/>
+              Pink + White — Frank Ocean
+            </span>
+            <span class="chip chip--5" data-chip>
+              ✦ 180+ campaigns
+            </span>
+          </div>
+        </aside>
+
+        <!-- Scrolling bio column -->
+        <div class="about__content">
+          <h2 class="about__hello" data-hello>
+            Hi — I'm <em>Samriddhi.</em>
+          </h2>
+
+          <div class="about__paragraphs">
+            <p class="about__lead" data-paragraph>
+              Three years deep into building voice, content engines, and quietly obsessive
+              communities for founder-led brands. I think in pillars, write like I'm DM-ing
+              a friend, and obsess over the metrics that actually <em>compound.</em>
+            </p>
+            <p class="about__lead" data-paragraph>
+              Before this I was a copywriter at a tiny agency in Bombay, ghost-writing
+              for SaaS founders by night. The Venn between <em>"good copy"</em> and
+              <em>"native social"</em> kept widening until it became the whole job.
+            </p>
+            <p class="about__lead" data-paragraph>
+              I work best with brands that have a point of view and a soft spot for craft.
+              If you've ever lost an hour to your own scroll-back tab, we'll get along.
+            </p>
+          </div>
+
+          <!-- Quick-fact grid -->
+          <div class="facts">
+            <div class="fact" data-fade>
+              <span class="fact__k">04</span>
+              <span class="fact__v">years in social</span>
+            </div>
+            <div class="fact" data-fade>
+              <span class="fact__k">42M+</span>
+              <span class="fact__v">organic views shipped</span>
+            </div>
+            <div class="fact" data-fade>
+              <span class="fact__k">19</span>
+              <span class="fact__v">brands, 0 NDA nightmares</span>
+            </div>
+            <div class="fact" data-fade>
+              <span class="fact__k">∞</span>
+              <span class="fact__v">drafts in Notion</span>
+            </div>
+          </div>
+
+          <!-- Toolbelt -->
+          <div class="toolbelt" data-fade>
+            <span class="toolbelt__label">Toolbelt —</span>
+            <ul class="toolbelt__list">
+              <li>Notion</li><li>Figma</li><li>Meta Ads</li><li>Later</li>
+              <li>Klaviyo</li><li>Sprout</li><li>CapCut</li><li>Beehiiv</li>
+              <li>Webflow</li><li>Linear</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ====== SERVICES ====== -->
+    <section class="services" id="services">
+      <div class="section__head">
+        <span class="section__index">02 / Services</span>
+        <span class="section__star">✦</span>
+      </div>
+
+      <h2 class="services__title">
+        What I <em>actually</em> do<br />when no one's watching.
+      </h2>
+
+      <ul class="services__list">
+        <li class="service" data-service>
+          <span class="service__num">A.</span>
+          <h3 class="service__name">Brand Voice &amp; Content Strategy</h3>
+          <p class="service__desc">Positioning sprints, pillar systems, monthly calendars, post-mortems — the operating system behind every viral hit.</p>
+          <span class="service__tag">Strategy</span>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">B.</span>
+          <h3 class="service__name">Community &amp; Engagement</h3>
+          <p class="service__desc">DM playbooks, UGC pipelines, super-fan programs. Turning followers into a moat your competitors can't copy.</p>
+          <span class="service__tag">Community</span>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">C.</span>
+          <h3 class="service__name">Paid Social &amp; Creator Ads</h3>
+          <p class="service__desc">Meta &amp; TikTok ad systems, creator briefs, weekly iteration loops. Built for CAC that goes down, not up.</p>
+          <span class="service__tag">Performance</span>
+        </li>
+        <li class="service" data-service>
+          <span class="service__num">D.</span>
+          <h3 class="service__name">Analytics &amp; Storytelling</h3>
+          <p class="service__desc">Dashboards that don't lie. Monthly reports your CEO actually reads. Insights that ship into next month's plan.</p>
+          <span class="service__tag">Reporting</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- ====== PROCESS (HORIZONTAL PIN SCROLL) ====== -->
+    <section class="process" id="process" data-process>
+      <div class="process__intro">
+        <span class="section__index">03 / Process</span>
+        <h2 class="process__title">How the work<br/>actually <em>moves.</em></h2>
+        <p class="process__sub">Four phases, ~6-week cadence. No fluff, plenty of receipts.</p>
+      </div>
+
+      <div class="process__viewport" data-process-viewport>
+        <div class="process__track" data-process-track>
+          <article class="step">
+            <span class="step__num">/ 01</span>
+            <h3 class="step__title">Listen.</h3>
+            <p class="step__copy">Two weeks of immersion — your DMs, comments, founder voice-notes, last 90 days of analytics. I write nothing yet.</p>
+            <ul class="step__bullets">
+              <li>Voice audit + competitor teardown</li>
+              <li>Audience &amp; top-of-funnel mapping</li>
+              <li>"What hurts" interview with your team</li>
+            </ul>
+          </article>
+          <article class="step">
+            <span class="step__num">/ 02</span>
+            <h3 class="step__title">Frame.</h3>
+            <p class="step__copy">A one-pager you'll actually re-read: brand voice, content pillars, north-star metrics. The thing the rest of the work hangs off.</p>
+            <ul class="step__bullets">
+              <li>Pillar system + tone guidelines</li>
+              <li>Quarterly themes &amp; campaign bets</li>
+              <li>KPI tree &amp; reporting cadence</li>
+            </ul>
+          </article>
+          <article class="step">
+            <span class="step__num">/ 03</span>
+            <h3 class="step__title">Ship.</h3>
+            <p class="step__copy">Weekly production rhythm — calendar, scripts, briefs, edits, paid layer. Built so your team can run it without me eventually.</p>
+            <ul class="step__bullets">
+              <li>4-week content calendars</li>
+              <li>Creator briefs &amp; UGC pipeline</li>
+              <li>Paid social + retargeting layer</li>
+            </ul>
+          </article>
+          <article class="step">
+            <span class="step__num">/ 04</span>
+            <h3 class="step__title">Learn.</h3>
+            <p class="step__copy">Monthly post-mortems with the boring numbers and the interesting ones. What worked goes into the system. What didn't gets archived, not buried.</p>
+            <ul class="step__bullets">
+              <li>Dashboard you actually open</li>
+              <li>Top-3 hits + top-3 misses</li>
+              <li>Next month's hypothesis bets</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== WORK / CASE STUDIES ====== -->
+    <section class="work" id="work">
+      <div class="section__head">
+        <span class="section__index">04 / Selected Work</span>
+        <span class="section__star">✦</span>
+      </div>
+
+      <h2 class="work__title">
+        Case studies, not<br />
+        <em>screenshots.</em>
+      </h2>
+
+      <div class="work__list">
+
+        <article class="case" data-case>
+          <div class="case__media">
+            <div class="case__visual" style="--c1:#ff5a36;--c2:#1b0f0c;">
+              <span class="case__sticker">↺ +1,420% reach</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__meta">2025 · DTC Beauty</span>
+            <h3 class="case__name">Lumen &amp; Loom</h3>
+            <p class="case__copy">Re-launched a 4-year-old slow-fashion label as a creator-first brand. Built a content pillar system, hired 14 nano-creators, ran a 90-day "Quiet Drops" campaign.</p>
+            <ul class="case__stats">
+              <li><strong>12K → 180K</strong><span>IG followers</span></li>
+              <li><strong>8.4%</strong><span>avg engagement</span></li>
+              <li><strong>3.1x</strong><span>ROAS on paid</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case" data-case>
+          <div class="case__media">
+            <div class="case__visual" style="--c1:#e8c547;--c2:#1a1408;">
+              <span class="case__sticker">⚡ 26 viral hits</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__meta">2024 · F&amp;B</span>
+            <h3 class="case__name">Brewmatic Coffee Co.</h3>
+            <p class="case__copy">Built a Reels-first content engine for a specialty roastery. Trained an in-house creator, locked a 4-week production rhythm, opened a UGC funnel through baristas.</p>
+            <ul class="case__stats">
+              <li><strong>42M</strong><span>views in 6 mo</span></li>
+              <li><strong>+340%</strong><span>DTC revenue</span></li>
+              <li><strong>11</strong><span>new wholesale leads</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case" data-case>
+          <div class="case__media">
+            <div class="case__visual" style="--c1:#7ad7a8;--c2:#0a1612;">
+              <span class="case__sticker">⌘ founder-led</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__meta">2024 · B2B SaaS</span>
+            <h3 class="case__name">Northpeak Studios</h3>
+            <p class="case__copy">Ghost-wrote LinkedIn for a 4-person founding team, built a thought-leadership system, layered in distribution through podcast clips and Twitter threads.</p>
+            <ul class="case__stats">
+              <li><strong>0 → 31K</strong><span>founder followers</span></li>
+              <li><strong>$1.2M</strong><span>inbound pipeline</span></li>
+              <li><strong>4.6x</strong><span>SQL volume</span></li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="case" data-case>
+          <div class="case__media">
+            <div class="case__visual" style="--c1:#c084fc;--c2:#0f0a1e;">
+              <span class="case__sticker">✷ creator-tech</span>
+            </div>
+          </div>
+          <div class="case__body">
+            <span class="case__meta">2023 · Creator Platform</span>
+            <h3 class="case__name">Halo &amp; Co.</h3>
+            <p class="case__copy">Launched a creator-economy SaaS into a noisy market with a community-led playbook — Discord, weekly office hours, a "founder diaries" Reels series.</p>
+            <ul class="case__stats">
+              <li><strong>9.2K</strong><span>waitlist signups</span></li>
+              <li><strong>62%</strong><span>activation</span></li>
+              <li><strong>#3</strong><span>Product Hunt</span></li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ====== STATS (PINNED COUNTER) ====== -->
+    <section class="stats" data-stats>
+      <div class="stats__inner">
+        <span class="stats__index" data-fade>By the numbers, candidly —</span>
+        <div class="stats__grid">
+          <div class="bignum" data-bignum data-target="180" data-suffix="+">
+            <span class="bignum__v">0</span>
+            <span class="bignum__label">campaigns shipped</span>
+          </div>
+          <div class="bignum" data-bignum data-target="42" data-suffix="M">
+            <span class="bignum__v">0</span>
+            <span class="bignum__label">organic views</span>
+          </div>
+          <div class="bignum" data-bignum data-target="19" data-suffix="">
+            <span class="bignum__v">0</span>
+            <span class="bignum__label">brands worked with</span>
+          </div>
+          <div class="bignum" data-bignum data-target="8.4" data-suffix="%">
+            <span class="bignum__v">0</span>
+            <span class="bignum__label">avg engagement</span>
+          </div>
+        </div>
+        <p class="stats__footnote" data-fade>* numbers pulled fresh — Q1 2026 review.</p>
+      </div>
+    </section>
+
+    <!-- ====== BRANDS MARQUEE ====== -->
+    <section class="brands">
+      <div class="brands__head">
+        <span class="section__index">05 / Trusted by</span>
+        <h2 class="brands__title">A few names<br/>I've helped <em>show up.</em></h2>
+      </div>
+
+      <div class="brands__marquee">
+        <div class="brands__track" data-marquee>
+          <span>Lumen &amp; Loom</span><span>✺</span>
+          <span>Brewmatic</span><span>✺</span>
+          <span>Northpeak</span><span>✺</span>
+          <span>Halo &amp; Co.</span><span>✺</span>
+          <span>Soft Static</span><span>✺</span>
+          <span>Mara Wellness</span><span>✺</span>
+          <span>Field Notes Co.</span><span>✺</span>
+          <span>Verso Studios</span><span>✺</span>
+        </div>
+        <div class="brands__track brands__track--reverse" data-marquee data-reverse>
+          <span>Tinwork</span><span>✺</span>
+          <span>Goodroom</span><span>✺</span>
+          <span>Aanya Skin</span><span>✺</span>
+          <span>Pebble Press</span><span>✺</span>
+          <span>Loop Audio</span><span>✺</span>
+          <span>Maple &amp; Mist</span><span>✺</span>
+          <span>Quiet Quarter</span><span>✺</span>
+          <span>The Honest Edit</span><span>✺</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====== TESTIMONIALS ====== -->
+    <section class="quotes">
+      <div class="section__head">
+        <span class="section__index">06 / Kind words</span>
+        <span class="section__star">✦</span>
+      </div>
+
+      <div class="quotes__list">
+        <figure class="quote" data-fade>
+          <blockquote>
+            "Samriddhi doesn't just post — she <em>architects</em>. We went from chasing trends to setting one. Best hire of the year."
+          </blockquote>
+          <figcaption>
+            <strong>Ananya R.</strong><span>Founder, Lumen &amp; Loom</span>
+          </figcaption>
+        </figure>
+        <figure class="quote" data-fade>
+          <blockquote>
+            "She turned our LinkedIn into the cheapest sales channel we own. Pipeline 4x in two quarters. Wild."
+          </blockquote>
+          <figcaption>
+            <strong>Devraj S.</strong><span>CEO, Northpeak Studios</span>
+          </figcaption>
+        </figure>
+        <figure class="quote" data-fade>
+          <blockquote>
+            "Calm, kind, surgical with feedback. Our team learned more in 60 days with her than 2 years on our own."
+          </blockquote>
+          <figcaption>
+            <strong>Maya K.</strong><span>Head of Brand, Brewmatic</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ====== CONTACT / FOOTER ====== -->
+    <section class="contact" id="contact">
+      <span class="contact__index">07 / Let's build</span>
+
+      <h2 class="contact__hello">
+        <span class="line"><span data-word>Have</span> <span data-word>a</span> <span data-word class="italic">brand</span></span>
+        <span class="line"><span data-word>worth</span> <span data-word class="italic">talking</span> <span data-word>about?</span></span>
+      </h2>
+
+      <a href="mailto:hello@samriddhi.studio" class="contact__email" data-magnetic>
+        hello@samriddhi.studio
+        <svg width="22" height="22" viewBox="0 0 14 14" fill="none"><path d="M3 11L11 3M11 3H4M11 3V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+
+      <div class="contact__grid">
+        <div>
+          <span class="contact__label">Booking</span>
+          <p>Open for Q3 2026 retainers &amp; one-off launches. Replies within 48h.</p>
+        </div>
+        <div>
+          <span class="contact__label">Elsewhere</span>
+          <ul class="contact__socials">
+            <li><a href="#" data-magnetic>Instagram ↗</a></li>
+            <li><a href="#" data-magnetic>LinkedIn ↗</a></li>
+            <li><a href="#" data-magnetic>Substack ↗</a></li>
+            <li><a href="#" data-magnetic>Are.na ↗</a></li>
+          </ul>
+        </div>
+        <div>
+          <span class="contact__label">Based in</span>
+          <p>Mumbai, India — working with brands across IST, GMT, EST.</p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <span>© 2026 — Samriddhi Studio</span>
+        <span class="footer__mid">Designed with care, animated with GSAP.</span>
+        <a href="#top" data-magnetic>Back to top ↑</a>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- ====== SCRIPTS ====== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
